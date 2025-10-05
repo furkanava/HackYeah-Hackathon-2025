@@ -12,7 +12,7 @@
 
 **Project Quantum Leap** addresses the ZUS challenge by delivering an innovative solution that goes beyond standard financial projection. Our platform tackles the critical societal problem of future financial security by bridging the gap between present career choices and long-term quality of life.
 
-### Why We Win
+### What makes us different?
 
 - **50% Subjective Criteria**: We maximize the highly weighted Creativity (30%) and Design (20%) evaluation criteria
 - **Advanced Technology**: AI-powered Monte Carlo simulation for probabilistic forecasting
@@ -44,26 +44,6 @@
   - Progress Tracking
   - Peer Comparisons
 
-### 3. ⚖️ ZUS 2025 Regulatory Fidelity
-- **Kapitał Początkowy (Initial Capital)**: Full implementation of pre-1999 contribution formula
-  - Contributory periods: 1.3% of assessment base per year
-  - Non-contributory periods: 0.7% per year (max 1/3 of contributory)
-  - Social part: 24% of base amount (PLN 293.01)
-  - Valorization from 1999 to 2025 (26 years @ 5% annually)
-- **ZUS 2025 Contribution Structure**:
-  - Total pension contribution rate: 19.52% of gross salary
-  - Assessment base cap: PLN 260,190 per year (2025)
-  - Account split: 12.22% main account + 7.3% sub-account
-- **GUS Life Expectancy Tables (2024 Update)**:
-  - Dynamic G-value based on retirement age and gender
-  - Male at 65: 216 months (18 years)
-  - Female at 65: 264 months (22 years)
-  - Longevity trend adjustment: +12.7 months/year for 30-year-olds
-- **NBP Inflation Forecasts (2025-2026)**:
-  - 2025: 3.7% CPI inflation (NBP market analyst survey)
-  - 2026: 2.9% CPI inflation
-  - Long-term target: 2.5%
-- **Minimum Pension Guarantee**: 1,780.96 PLN (2025 standard)
 
 ---
 
@@ -481,6 +461,7 @@ Over 80+ translation strings covering:
 **Project Quantum Leap Team**
 - Full-stack development
 - UX/UI Design
+- Academical Research
 - Behavioral economics consulting
 - ZUS regulatory compliance
 
